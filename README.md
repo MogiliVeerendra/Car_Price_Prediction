@@ -143,7 +143,7 @@ Use the `/predict` POST endpoint to predict a car's selling price.
 
 ```json
 {
-    "predicted_price": 701666.67,
+    "predicted_price":  557666.67,
     "currency": "INR"
 }
 ```
