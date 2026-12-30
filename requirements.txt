@@ -1,8 +1,7 @@
-python==3.14
-fastapi[standard]
-pydantic
-joblib
-numpy==2.6.0
+fastapi
+uvicorn
+numpy
 pandas
-scikit-learn==1.9.0
+scikit-learn
 scipy
+joblib
