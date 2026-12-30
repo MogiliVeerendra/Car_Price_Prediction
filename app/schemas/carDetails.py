@@ -19,7 +19,7 @@ class CarDetails(BaseModel):
     ]
     transmission:Literal[
         "Automatic",
-        "manual"
+        "Manual"
     ]
     owner:Literal[
         "First Owner",
